@@ -1,0 +1,1 @@
+import{_ as t}from"./q-BKZ00VYc.js";import{n as o,c as e}from"./q-B9AEGSAt.js";const i=o(e(()=>t(()=>import("./q-CdeX6XIV.js"),[]),"s_JuTI5XnqLy0")),n={title:"404 | HFHS School Festival 2026",meta:[{name:"description",content:"Custom not found page for the HFHS School Festival 2026 website."}]};export{i as default,n as head};

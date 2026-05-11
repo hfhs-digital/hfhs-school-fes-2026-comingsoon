@@ -1,0 +1,1 @@
+import{v as n}from"./q-B9AEGSAt.js";import{x as c}from"./q-B9AEGSAt.js";import{_auto_getCountdown as s}from"./q-BFHqfd8D.js";const u=({cleanup:i})=>{const[t]=n();let o;const e=()=>{t.value=s(),t.value.isLive||(o=window.setTimeout(e,1e3))};o=window.setTimeout(e,1e3),i(()=>{o&&window.clearTimeout(o)})};export{c as _hW,u as s_hs55Cc65pvA};

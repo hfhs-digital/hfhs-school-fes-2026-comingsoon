@@ -1,0 +1,872 @@
+{
+	"version": "1",
+	"manifestHash": "mkx0mm",
+	"options": {
+		"target": "client",
+		"buildMode": "production",
+		"entryStrategy": {
+			"type": "smart"
+		}
+	},
+	"core": "q-B9AEGSAt.js",
+	"preloader": "q-BKZ00VYc.js",
+	"bundleGraphAsset": "assets/CemUNuW6-bundle-graph.json",
+	"injections": [
+		{
+			"tag": "style",
+			"location": "head",
+			"attributes": {
+				"data-src": "/assets/COqcMfwF-style.css",
+				"dangerouslySetInnerHTML": ":root{color-scheme:light;--bg: #f7fbff;--navy: #14304f;--navy-soft: #2b5277;--text: #17314f;--muted: #5c7694;--line: rgba(20, 48, 79, .14);--shadow: 0 30px 90px rgba(77, 129, 177, .12);font-family:Inter,Helvetica Neue,Arial,sans-serif}*{box-sizing:border-box}html,body{margin:0;min-height:100%;color:var(--text);background:radial-gradient(circle at 12% 22%,rgba(255,255,255,.92),transparent 30%),radial-gradient(circle at 88% 16%,rgba(213,236,255,.88),transparent 24%),radial-gradient(circle at 50% 100%,rgba(225,241,255,.82),transparent 36%),linear-gradient(180deg,#fbfdff,#f1f8ff 48%,#f7fbff)}body{min-height:100vh}main{display:block}time{font:inherit}.festival-page{position:relative;display:flex;justify-content:center;align-items:center;min-height:100vh;padding:clamp(24px,5vw,56px);overflow:hidden;isolation:isolate}.festival-page__glow{position:absolute;inset:0;pointer-events:none}.festival-page__glow{filter:blur(32px)}.festival-page__glow--one{inset:auto auto 10% -6%;width:380px;height:380px;border-radius:50%;background:#cbe7ffd9}.festival-page__glow--two{inset:2% -10% auto auto;width:480px;height:480px;border-radius:50%;background:#e4f1ffe6}.hero{position:relative;width:min(800px,100%);padding:clamp(18px,3vw,28px) 0}.hero--narrow{width:min(560px,100%)}.hero__eyebrow,.hero__caption,.countdown__label{letter-spacing:.16em;text-transform:uppercase}.hero__eyebrow{margin:0 0 14px;font-size:.72rem;color:var(--navy-soft)}.hero__title{display:grid;gap:4px;margin:0;font-size:clamp(2.7rem,7.6vw,5.8rem);font-weight:600;line-height:.94;letter-spacing:-.08em}.hero__title span:last-child{color:var(--navy)}.hero__lead{max-width:19rem;margin:18px 0 0;font-size:clamp(.98rem,1.8vw,1.08rem);line-height:1.7;color:var(--muted)}.hero__caption{display:inline-flex;flex-wrap:wrap;align-items:center;gap:10px;margin:16px 0 0;font-size:.72rem;color:var(--navy-soft)}.hero__caption-separator{width:18px;height:1px;background:#14304f38}.hero__date{margin:0;font-size:inherit;font-weight:600;letter-spacing:inherit;color:inherit}.hero__live{margin:28px 0 0;padding-top:18px;border-top:1px solid var(--line);font-size:.94rem;line-height:1.65;color:var(--muted)}.hero__message{max-width:28rem;margin:16px 0 0;font-size:.98rem;line-height:1.7;color:var(--muted)}.hero__actions{margin-top:28px}.hero__link{display:inline-flex;align-items:center;justify-content:center;padding:12px 18px;border:1px solid var(--line);border-radius:999px;background:#ffffff8c;color:var(--navy);text-decoration:none;transition:background-color .16s ease,border-color .16s ease,transform .16s ease}.hero__link:hover{background:#ffffffe0;border-color:#14304f3d;transform:translateY(-1px)}.countdown{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));width:min(620px,100%);gap:clamp(14px,2vw,22px);margin-top:clamp(24px,4vw,36px);padding-top:18px;border-top:1px solid var(--line)}.countdown__item{display:grid;gap:6px;align-content:start}.countdown__value-frame{display:block;min-height:1em;overflow:hidden}.countdown__value{display:block;font-size:clamp(2.2rem,5.4vw,4.2rem);font-weight:600;line-height:1;letter-spacing:-.08em;color:var(--navy);animation:countdown-tick .52s cubic-bezier(.22,1,.36,1)}.countdown__label{font-size:.62rem;color:var(--muted)}@keyframes countdown-tick{0%{opacity:0;filter:blur(10px)}to{opacity:1;filter:blur(0)}}@media(max-width:900px){.festival-page{padding:32px 28px 40px}.festival-page__glow--one{width:300px;height:300px}.festival-page__glow--two{width:360px;height:360px}.hero{width:min(680px,100%)}.hero--narrow{width:min(520px,100%)}}@media(max-width:680px){.festival-page{place-items:start;padding:64px 22px 32px}.hero{padding:0}.hero__title{font-size:clamp(2.5rem,11vw,4rem)}.hero__message{max-width:21rem;margin-top:14px;font-size:.94rem}.hero__caption{display:grid;gap:6px;margin-top:14px}.hero__caption-separator{display:none}.countdown{grid-template-columns:repeat(2,minmax(0,1fr));width:min(360px,100%);gap:16px 14px;margin-top:22px;padding-top:16px}.countdown__value{font-size:clamp(2rem,11vw,3.2rem)}.countdown__label{font-size:.58rem}}@media(max-width:420px){.festival-page{padding:56px 18px 28px}.festival-page__glow--one{width:220px;height:220px}.festival-page__glow--two{width:280px;height:280px}.hero__eyebrow,.hero__caption,.countdown__label{letter-spacing:.12em}.hero__eyebrow,.hero__caption{font-size:.66rem}.hero__title{font-size:clamp(2.15rem,12vw,3.2rem)}.hero__actions{margin-top:24px}.countdown{width:100%;gap:14px 12px}}\n"
+			}
+		}
+	],
+	"mapping": {
+		"s_32KLFlOO5uE": "q-Cci7onZZ.js",
+		"s_Ysfvd0zsHZc": "q-C3VPOm6n.js",
+		"s_26Zk9LevwR4": "q-ByyWyXy6.js",
+		"s_35YlVmV10xA": "q-CdfCxbnN.js",
+		"s_hs55Cc65pvA": "q-IPdyjBiX.js",
+		"s_0vphQYqOdZI": "q-Dxjmux29.js",
+		"s_1raneLGffO8": "q-CpMltBuD.js",
+		"s_B0lqk5IDDy4": "q-DIRf1EaU.js",
+		"s_JuTI5XnqLy0": "q-CdeX6XIV.js",
+		"s_MiPVFWJLcMo": "q-Cci7onZZ.js",
+		"s_ScE8eseirUA": "q-CfnYwdMY.js",
+		"s_bmV0oH7tsks": "q-B6TruVwv.js",
+		"s_p1yCGpFL1xE": "q-C3VPOm6n.js",
+		"s_pWsmcogutG8": "q-CvRbgL5K.js",
+		"s_tntnak2DhJ8": "q-CgzuQ00F.js",
+		"s_K4gvalEGCME": "q-C3VPOm6n.js",
+		"s_9KRx0IOCHt8": "q-BihhsMc7.js",
+		"s_A5SCimyrjAE": "q-BE7GTalV.js",
+		"s_N26RLdG0oBg": "q-DolDEs6r.js",
+		"s_WfTOxT4IrdA": "q-VyJ14jEG.js",
+		"s_0HB1p804N00": "q-CpMltBuD.js",
+		"s_74kvkuGdvug": "q-CpMltBuD.js",
+		"s_PmWjL2RrvZM": "q-Cci7onZZ.js",
+		"s_US0pTyQnOdc": "q-B6TruVwv.js",
+		"s_aww2BzpANGM": "q-C3VPOm6n.js",
+		"s_qGVD1Sz413o": "q-C3VPOm6n.js",
+		"s_xe8duyQ5aaU": "q-CvRbgL5K.js",
+		"s_zPJUEsxZLIA": "q-CpMltBuD.js",
+		"s_zpHcJzYZ88E": "q-CvRbgL5K.js"
+	},
+	"bundles": {
+		"q-B6TruVwv.js": {
+			"size": 542,
+			"total": 50613,
+			"imports": [
+				"q-B9AEGSAt.js"
+			],
+			"origins": [
+				"node_modules\\@builder.io\\qwik-city\\lib\\index.qwik.mjs_ErrorBoundary_component_bmV0oH7tsks.js",
+				"node_modules\\@builder.io\\qwik-city\\lib\\index.qwik.mjs_ErrorBoundary_component_useOnWindow_US0pTyQnOdc.js"
+			],
+			"symbols": [
+				"s_bmV0oH7tsks",
+				"s_US0pTyQnOdc"
+			],
+			"interactivity": 2
+		},
+		"q-B9AEGSAt.js": {
+			"size": 50071,
+			"total": 50071,
+			"origins": [
+				"node_modules\\@builder.io\\qwik\\dist\\core.min.mjs"
+			],
+			"interactivity": 0
+		},
+		"q-BE7GTalV.js": {
+			"size": 170,
+			"total": 50241,
+			"imports": [
+				"q-B9AEGSAt.js"
+			],
+			"origins": [
+				"node_modules\\@builder.io\\qwik-city\\lib\\index.qwik.mjs_Form_form_onSubmit_A5SCimyrjAE.js"
+			],
+			"symbols": [
+				"s_A5SCimyrjAE"
+			],
+			"interactivity": 1
+		},
+		"q-BFHqfd8D.js": {
+			"size": 828,
+			"total": 50899,
+			"imports": [
+				"q-B9AEGSAt.js"
+			],
+			"dynamicImports": [
+				"q-DIRf1EaU.js"
+			],
+			"origins": [
+				"src\\routes\\index.tsx"
+			],
+			"interactivity": 0
+		},
+		"q-BFiCKJbG.js": {
+			"size": 7018,
+			"total": 57089,
+			"imports": [
+				"q-B9AEGSAt.js"
+			],
+			"dynamicImports": [
+				"q-BihhsMc7.js",
+				"q-C3VPOm6n.js",
+				"q-CfnYwdMY.js",
+				"q-CpMltBuD.js"
+			],
+			"origins": [
+				"node_modules\\@builder.io\\qwik-city\\lib\\index.qwik.mjs"
+			],
+			"interactivity": 0
+		},
+		"q-BihhsMc7.js": {
+			"size": 2237,
+			"total": 2237,
+			"origins": [
+				"node_modules\\@builder.io\\qwik-city\\lib\\index.qwik.mjs_spaInit_event_9KRx0IOCHt8.js"
+			],
+			"symbols": [
+				"s_9KRx0IOCHt8"
+			],
+			"interactivity": 1
+		},
+		"q-BKZ00VYc.js": {
+			"size": 3729,
+			"total": 3729,
+			"origins": [
+				"@builder.io\\qwik\\build",
+				"node_modules\\@builder.io\\qwik\\dist\\preloader.mjs"
+			],
+			"interactivity": 0
+		},
+		"q-ByicaXhp.js": {
+			"size": 195,
+			"total": 195,
+			"dynamicImports": [
+				"q-BFHqfd8D.js",
+				"q-DTsHUBDH.js"
+			],
+			"origins": [
+				"@qwik-city-plan"
+			],
+			"interactivity": 0
+		},
+		"q-ByyWyXy6.js": {
+			"size": 150,
+			"total": 50221,
+			"imports": [
+				"q-B9AEGSAt.js"
+			],
+			"origins": [
+				"node_modules\\@builder.io\\qwik-city\\lib\\index.qwik.mjs_usePreventNavigateQrl_useVisibleTask_26Zk9LevwR4.js"
+			],
+			"symbols": [
+				"s_26Zk9LevwR4"
+			],
+			"interactivity": 3
+		},
+		"q-C3VPOm6n.js": {
+			"size": 6880,
+			"total": 114235,
+			"imports": [
+				"q-B9AEGSAt.js",
+				"q-BFiCKJbG.js",
+				"q-ByicaXhp.js"
+			],
+			"origins": [
+				"node_modules\\@builder.io\\qwik-city\\lib\\index.qwik.mjs_QwikCityProvider_component_goto_aww2BzpANGM.js",
+				"node_modules\\@builder.io\\qwik-city\\lib\\index.qwik.mjs_QwikCityProvider_component_p1yCGpFL1xE.js",
+				"node_modules\\@builder.io\\qwik-city\\lib\\index.qwik.mjs_QwikCityProvider_component_registerPreventNav_qGVD1Sz413o.js",
+				"node_modules\\@builder.io\\qwik-city\\lib\\index.qwik.mjs_QwikCityProvider_component_useStyles_K4gvalEGCME.js",
+				"node_modules\\@builder.io\\qwik-city\\lib\\index.qwik.mjs_QwikCityProvider_component_useTask_Ysfvd0zsHZc.js"
+			],
+			"symbols": [
+				"s_aww2BzpANGM",
+				"s_K4gvalEGCME",
+				"s_p1yCGpFL1xE",
+				"s_qGVD1Sz413o",
+				"s_Ysfvd0zsHZc"
+			],
+			"interactivity": 3
+		},
+		"q-Cci7onZZ.js": {
+			"size": 1308,
+			"total": 108468,
+			"imports": [
+				"q-B9AEGSAt.js",
+				"q-BFiCKJbG.js"
+			],
+			"origins": [
+				"node_modules\\@builder.io\\qwik-city\\lib\\index.qwik.mjs_QwikCityMockProvider_component_MiPVFWJLcMo.js",
+				"node_modules\\@builder.io\\qwik-city\\lib\\index.qwik.mjs_QwikCityMockProvider_component_goto_PmWjL2RrvZM.js",
+				"node_modules\\@builder.io\\qwik-city\\lib\\index.qwik.mjs_QwikCityMockProvider_component_useTask_32KLFlOO5uE.js"
+			],
+			"symbols": [
+				"s_32KLFlOO5uE",
+				"s_MiPVFWJLcMo",
+				"s_PmWjL2RrvZM"
+			],
+			"interactivity": 3
+		},
+		"q-CdeX6XIV.js": {
+			"size": 917,
+			"total": 108077,
+			"imports": [
+				"q-B9AEGSAt.js",
+				"q-BFiCKJbG.js"
+			],
+			"origins": [
+				"src\\routes\\404.tsx__404_component_JuTI5XnqLy0.js"
+			],
+			"symbols": [
+				"s_JuTI5XnqLy0"
+			],
+			"interactivity": 2
+		},
+		"q-CdfCxbnN.js": {
+			"size": 336,
+			"total": 50407,
+			"imports": [
+				"q-B9AEGSAt.js"
+			],
+			"origins": [
+				"node_modules\\@builder.io\\qwik-city\\lib\\index.qwik.mjs_Link_component_useVisibleTask_35YlVmV10xA.js"
+			],
+			"symbols": [
+				"s_35YlVmV10xA"
+			],
+			"interactivity": 3
+		},
+		"q-CfnYwdMY.js": {
+			"size": 958,
+			"total": 108118,
+			"imports": [
+				"q-B9AEGSAt.js",
+				"q-BFiCKJbG.js"
+			],
+			"origins": [
+				"node_modules\\@builder.io\\qwik-city\\lib\\index.qwik.mjs_RouterOutlet_component_ScE8eseirUA.js"
+			],
+			"symbols": [
+				"s_ScE8eseirUA"
+			],
+			"interactivity": 2
+		},
+		"q-CgzuQ00F.js": {
+			"size": 403,
+			"total": 157799,
+			"imports": [
+				"q-B9AEGSAt.js",
+				"q-BFiCKJbG.js",
+				"q-DH8X5Ag9.js"
+			],
+			"origins": [
+				"src\\root.tsx_root_component_tntnak2DhJ8.js"
+			],
+			"symbols": [
+				"s_tntnak2DhJ8"
+			],
+			"interactivity": 2
+		},
+		"q-CpMltBuD.js": {
+			"size": 2146,
+			"total": 109306,
+			"imports": [
+				"q-B9AEGSAt.js",
+				"q-BFiCKJbG.js"
+			],
+			"dynamicImports": [
+				"q-CdfCxbnN.js"
+			],
+			"origins": [
+				"node_modules\\@builder.io\\qwik-city\\lib\\index.qwik.mjs_Link_component_1raneLGffO8.js",
+				"node_modules\\@builder.io\\qwik-city\\lib\\index.qwik.mjs_Link_component_handleClientSideNavigation_0HB1p804N00.js",
+				"node_modules\\@builder.io\\qwik-city\\lib\\index.qwik.mjs_Link_component_handlePrefetch_zPJUEsxZLIA.js",
+				"node_modules\\@builder.io\\qwik-city\\lib\\index.qwik.mjs_Link_component_handlePreload_74kvkuGdvug.js"
+			],
+			"symbols": [
+				"s_0HB1p804N00",
+				"s_1raneLGffO8",
+				"s_74kvkuGdvug",
+				"s_zPJUEsxZLIA"
+			],
+			"interactivity": 2
+		},
+		"q-CvRbgL5K.js": {
+			"size": 1406,
+			"total": 108566,
+			"imports": [
+				"q-B9AEGSAt.js",
+				"q-BFiCKJbG.js"
+			],
+			"origins": [
+				"node_modules\\@builder.io\\qwik-city\\lib\\index.qwik.mjs_GetForm_component_form_onSubmit_1_xe8duyQ5aaU.js",
+				"node_modules\\@builder.io\\qwik-city\\lib\\index.qwik.mjs_GetForm_component_form_onSubmit_zpHcJzYZ88E.js",
+				"node_modules\\@builder.io\\qwik-city\\lib\\index.qwik.mjs_GetForm_component_pWsmcogutG8.js"
+			],
+			"symbols": [
+				"s_pWsmcogutG8",
+				"s_xe8duyQ5aaU",
+				"s_zpHcJzYZ88E"
+			],
+			"interactivity": 2
+		},
+		"q-D6WVZC6l.js": {
+			"size": 171,
+			"total": 50242,
+			"imports": [
+				"q-B9AEGSAt.js"
+			],
+			"dynamicImports": [
+				"q-CgzuQ00F.js"
+			],
+			"origins": [
+				"src\\global.css",
+				"src\\root.tsx"
+			],
+			"interactivity": 0
+		},
+		"q-DH8X5Ag9.js": {
+			"size": 165,
+			"total": 50236,
+			"imports": [
+				"q-B9AEGSAt.js"
+			],
+			"dynamicImports": [
+				"q-Dxjmux29.js"
+			],
+			"origins": [
+				"src\\components\\router-head\\router-head.tsx"
+			],
+			"interactivity": 0
+		},
+		"q-DIRf1EaU.js": {
+			"size": 1469,
+			"total": 102439,
+			"imports": [
+				"q-B9AEGSAt.js",
+				"q-BFHqfd8D.js"
+			],
+			"dynamicImports": [
+				"q-IPdyjBiX.js"
+			],
+			"origins": [
+				"src\\routes\\index.tsx_routes_component_B0lqk5IDDy4.js"
+			],
+			"symbols": [
+				"s_B0lqk5IDDy4"
+			],
+			"interactivity": 2
+		},
+		"q-DolDEs6r.js": {
+			"size": 811,
+			"total": 50882,
+			"imports": [
+				"q-B9AEGSAt.js"
+			],
+			"origins": [
+				"node_modules\\@builder.io\\qwik-city\\lib\\index.qwik.mjs_routeActionQrl_action_submit_N26RLdG0oBg.js"
+			],
+			"symbols": [
+				"s_N26RLdG0oBg"
+			],
+			"interactivity": 1
+		},
+		"q-DTsHUBDH.js": {
+			"size": 328,
+			"total": 50399,
+			"imports": [
+				"q-B9AEGSAt.js"
+			],
+			"dynamicImports": [
+				"q-CdeX6XIV.js"
+			],
+			"origins": [
+				"src\\routes\\404.tsx"
+			],
+			"interactivity": 0
+		},
+		"q-Dxjmux29.js": {
+			"size": 830,
+			"total": 107990,
+			"imports": [
+				"q-B9AEGSAt.js",
+				"q-BFiCKJbG.js"
+			],
+			"origins": [
+				"src\\components\\router-head\\router-head.tsx_RouterHead_component_0vphQYqOdZI.js"
+			],
+			"symbols": [
+				"s_0vphQYqOdZI"
+			],
+			"interactivity": 2
+		},
+		"q-IPdyjBiX.js": {
+			"size": 339,
+			"total": 101309,
+			"imports": [
+				"q-B9AEGSAt.js",
+				"q-BFHqfd8D.js"
+			],
+			"origins": [
+				"src\\routes\\index.tsx_routes_component_useVisibleTask_hs55Cc65pvA.js"
+			],
+			"symbols": [
+				"s_hs55Cc65pvA"
+			],
+			"interactivity": 3
+		},
+		"q-naDMFAHy.js": {
+			"size": 3100,
+			"total": 3100,
+			"origins": [
+				"node_modules\\@builder.io\\qwik\\dist\\qwikloader.js"
+			],
+			"interactivity": 0
+		},
+		"q-VyJ14jEG.js": {
+			"size": 1310,
+			"total": 108470,
+			"imports": [
+				"q-B9AEGSAt.js",
+				"q-BFiCKJbG.js"
+			],
+			"origins": [
+				"node_modules\\@builder.io\\qwik-city\\lib\\index.qwik.mjs_serverQrl_rpc_WfTOxT4IrdA.js"
+			],
+			"symbols": [
+				"s_WfTOxT4IrdA"
+			],
+			"interactivity": 1
+		}
+	},
+	"assets": {
+		"assets/COqcMfwF-style.css": {
+			"name": "style.css",
+			"size": 4458
+		},
+		"assets/CemUNuW6-bundle-graph.json": {
+			"name": "bundle-graph.json",
+			"size": 152
+		}
+	},
+	"symbols": {
+		"s_32KLFlOO5uE": {
+			"displayName": "index.qwik.mjs_QwikCityMockProvider_component_useTask",
+			"hash": "32KLFlOO5uE",
+			"ctxKind": "function",
+			"ctxName": "useTask$",
+			"captures": true,
+			"canonicalFilename": "index.qwik.mjs_QwikCityMockProvider_component_useTask_32KLFlOO5uE",
+			"parent": "s_MiPVFWJLcMo",
+			"origin": "../node_modules/@builder.io/qwik-city/lib/index.qwik.mjs",
+			"loc": [
+				40401,
+				40668
+			]
+		},
+		"s_Ysfvd0zsHZc": {
+			"displayName": "index.qwik.mjs_QwikCityProvider_component_useTask",
+			"hash": "Ysfvd0zsHZc",
+			"ctxKind": "function",
+			"ctxName": "useTask$",
+			"captures": true,
+			"canonicalFilename": "index.qwik.mjs_QwikCityProvider_component_useTask_Ysfvd0zsHZc",
+			"parent": "s_p1yCGpFL1xE",
+			"origin": "../node_modules/@builder.io/qwik-city/lib/index.qwik.mjs",
+			"loc": [
+				29312,
+				38816
+			]
+		},
+		"s_26Zk9LevwR4": {
+			"displayName": "index.qwik.mjs_usePreventNavigateQrl_useVisibleTask",
+			"hash": "26Zk9LevwR4",
+			"ctxKind": "function",
+			"ctxName": "useVisibleTask$",
+			"captures": true,
+			"canonicalFilename": "index.qwik.mjs_usePreventNavigateQrl_useVisibleTask_26Zk9LevwR4",
+			"parent": null,
+			"origin": "../node_modules/@builder.io/qwik-city/lib/index.qwik.mjs",
+			"loc": [
+				22417,
+				22445
+			]
+		},
+		"s_35YlVmV10xA": {
+			"displayName": "index.qwik.mjs_Link_component_useVisibleTask",
+			"hash": "35YlVmV10xA",
+			"ctxKind": "function",
+			"ctxName": "useVisibleTask$",
+			"captures": true,
+			"canonicalFilename": "index.qwik.mjs_Link_component_useVisibleTask_35YlVmV10xA",
+			"parent": "s_1raneLGffO8",
+			"origin": "../node_modules/@builder.io/qwik-city/lib/index.qwik.mjs",
+			"loc": [
+				42610,
+				43060
+			]
+		},
+		"s_hs55Cc65pvA": {
+			"displayName": "index.tsx_routes_component_useVisibleTask",
+			"hash": "hs55Cc65pvA",
+			"ctxKind": "function",
+			"ctxName": "useVisibleTask$",
+			"captures": true,
+			"canonicalFilename": "index.tsx_routes_component_useVisibleTask_hs55Cc65pvA",
+			"parent": "s_B0lqk5IDDy4",
+			"origin": "routes/index.tsx",
+			"loc": [
+				999,
+				1333
+			]
+		},
+		"s_0vphQYqOdZI": {
+			"displayName": "router-head.tsx_RouterHead_component",
+			"hash": "0vphQYqOdZI",
+			"ctxKind": "function",
+			"ctxName": "component$",
+			"captures": false,
+			"canonicalFilename": "router-head.tsx_RouterHead_component_0vphQYqOdZI",
+			"parent": null,
+			"origin": "components/router-head/router-head.tsx",
+			"loc": [
+				241,
+				1074
+			]
+		},
+		"s_1raneLGffO8": {
+			"displayName": "index.qwik.mjs_Link_component",
+			"hash": "1raneLGffO8",
+			"ctxKind": "function",
+			"ctxName": "component$",
+			"captures": false,
+			"canonicalFilename": "index.qwik.mjs_Link_component_1raneLGffO8",
+			"parent": null,
+			"origin": "../node_modules/@builder.io/qwik-city/lib/index.qwik.mjs",
+			"loc": [
+				40741,
+				43648
+			]
+		},
+		"s_B0lqk5IDDy4": {
+			"displayName": "index.tsx_routes_component",
+			"hash": "B0lqk5IDDy4",
+			"ctxKind": "function",
+			"ctxName": "component$",
+			"captures": false,
+			"canonicalFilename": "index.tsx_routes_component_B0lqk5IDDy4",
+			"parent": null,
+			"origin": "routes/index.tsx",
+			"loc": [
+				870,
+				2633
+			]
+		},
+		"s_JuTI5XnqLy0": {
+			"displayName": "404.tsx__404_component",
+			"hash": "JuTI5XnqLy0",
+			"ctxKind": "function",
+			"ctxName": "component$",
+			"captures": false,
+			"canonicalFilename": "404.tsx__404_component_JuTI5XnqLy0",
+			"parent": null,
+			"origin": "routes/404.tsx",
+			"loc": [
+				141,
+				962
+			]
+		},
+		"s_MiPVFWJLcMo": {
+			"displayName": "index.qwik.mjs_QwikCityMockProvider_component",
+			"hash": "MiPVFWJLcMo",
+			"ctxKind": "function",
+			"ctxName": "component$",
+			"captures": false,
+			"canonicalFilename": "index.qwik.mjs_QwikCityMockProvider_component_MiPVFWJLcMo",
+			"parent": null,
+			"origin": "../node_modules/@builder.io/qwik-city/lib/index.qwik.mjs",
+			"loc": [
+				39064,
+				40714
+			]
+		},
+		"s_ScE8eseirUA": {
+			"displayName": "index.qwik.mjs_RouterOutlet_component",
+			"hash": "ScE8eseirUA",
+			"ctxKind": "function",
+			"ctxName": "component$",
+			"captures": false,
+			"canonicalFilename": "index.qwik.mjs_RouterOutlet_component_ScE8eseirUA",
+			"parent": null,
+			"origin": "../node_modules/@builder.io/qwik-city/lib/index.qwik.mjs",
+			"loc": [
+				7025,
+				8179
+			]
+		},
+		"s_bmV0oH7tsks": {
+			"displayName": "index.qwik.mjs_ErrorBoundary_component",
+			"hash": "bmV0oH7tsks",
+			"ctxKind": "function",
+			"ctxName": "component$",
+			"captures": false,
+			"canonicalFilename": "index.qwik.mjs_ErrorBoundary_component_bmV0oH7tsks",
+			"parent": null,
+			"origin": "../node_modules/@builder.io/qwik-city/lib/index.qwik.mjs",
+			"loc": [
+				58927,
+				59237
+			]
+		},
+		"s_p1yCGpFL1xE": {
+			"displayName": "index.qwik.mjs_QwikCityProvider_component",
+			"hash": "p1yCGpFL1xE",
+			"ctxKind": "function",
+			"ctxName": "component$",
+			"captures": false,
+			"canonicalFilename": "index.qwik.mjs_QwikCityProvider_component_p1yCGpFL1xE",
+			"parent": null,
+			"origin": "../node_modules/@builder.io/qwik-city/lib/index.qwik.mjs",
+			"loc": [
+				23853,
+				38862
+			]
+		},
+		"s_pWsmcogutG8": {
+			"displayName": "index.qwik.mjs_GetForm_component",
+			"hash": "pWsmcogutG8",
+			"ctxKind": "function",
+			"ctxName": "component$",
+			"captures": false,
+			"canonicalFilename": "index.qwik.mjs_GetForm_component_pWsmcogutG8",
+			"parent": null,
+			"origin": "../node_modules/@builder.io/qwik-city/lib/index.qwik.mjs",
+			"loc": [
+				60563,
+				61716
+			]
+		},
+		"s_tntnak2DhJ8": {
+			"displayName": "root.tsx_root_component",
+			"hash": "tntnak2DhJ8",
+			"ctxKind": "function",
+			"ctxName": "component$",
+			"captures": false,
+			"canonicalFilename": "root.tsx_root_component_tntnak2DhJ8",
+			"parent": null,
+			"origin": "root.tsx",
+			"loc": [
+				241,
+				761
+			]
+		},
+		"s_K4gvalEGCME": {
+			"displayName": "index.qwik.mjs_QwikCityProvider_component_useStyles",
+			"hash": "K4gvalEGCME",
+			"ctxKind": "function",
+			"ctxName": "useStyles$",
+			"captures": false,
+			"canonicalFilename": "index.qwik.mjs_QwikCityProvider_component_useStyles_K4gvalEGCME",
+			"parent": "s_p1yCGpFL1xE",
+			"origin": "../node_modules/@builder.io/qwik-city/lib/index.qwik.mjs",
+			"loc": [
+				23879,
+				23913
+			]
+		},
+		"s_9KRx0IOCHt8": {
+			"displayName": "index.qwik.mjs_spaInit_event",
+			"hash": "9KRx0IOCHt8",
+			"ctxKind": "function",
+			"ctxName": "event$",
+			"captures": false,
+			"canonicalFilename": "index.qwik.mjs_spaInit_event_9KRx0IOCHt8",
+			"parent": null,
+			"origin": "../node_modules/@builder.io/qwik-city/lib/index.qwik.mjs",
+			"loc": [
+				1324,
+				6990
+			]
+		},
+		"s_A5SCimyrjAE": {
+			"displayName": "index.qwik.mjs_Form_form_onSubmit",
+			"hash": "A5SCimyrjAE",
+			"ctxKind": "function",
+			"ctxName": "$",
+			"captures": true,
+			"canonicalFilename": "index.qwik.mjs_Form_form_onSubmit_A5SCimyrjAE",
+			"parent": null,
+			"origin": "../node_modules/@builder.io/qwik-city/lib/index.qwik.mjs",
+			"loc": [
+				59694,
+				59808
+			]
+		},
+		"s_N26RLdG0oBg": {
+			"displayName": "index.qwik.mjs_routeActionQrl_action_submit",
+			"hash": "N26RLdG0oBg",
+			"ctxKind": "function",
+			"ctxName": "$",
+			"captures": true,
+			"canonicalFilename": "index.qwik.mjs_routeActionQrl_action_submit_N26RLdG0oBg",
+			"parent": null,
+			"origin": "../node_modules/@builder.io/qwik-city/lib/index.qwik.mjs",
+			"loc": [
+				46233,
+				47878
+			]
+		},
+		"s_WfTOxT4IrdA": {
+			"displayName": "index.qwik.mjs_serverQrl_rpc",
+			"hash": "WfTOxT4IrdA",
+			"ctxKind": "function",
+			"ctxName": "$",
+			"captures": true,
+			"canonicalFilename": "index.qwik.mjs_serverQrl_rpc_WfTOxT4IrdA",
+			"parent": null,
+			"origin": "../node_modules/@builder.io/qwik-city/lib/index.qwik.mjs",
+			"loc": [
+				54345,
+				57419
+			]
+		},
+		"s_0HB1p804N00": {
+			"displayName": "index.qwik.mjs_Link_component_handleClientSideNavigation",
+			"hash": "0HB1p804N00",
+			"ctxKind": "function",
+			"ctxName": "$",
+			"captures": true,
+			"canonicalFilename": "index.qwik.mjs_Link_component_handleClientSideNavigation_0HB1p804N00",
+			"parent": "s_1raneLGffO8",
+			"origin": "../node_modules/@builder.io/qwik-city/lib/index.qwik.mjs",
+			"loc": [
+				42031,
+				42457
+			]
+		},
+		"s_74kvkuGdvug": {
+			"displayName": "index.qwik.mjs_Link_component_handlePreload",
+			"hash": "74kvkuGdvug",
+			"ctxKind": "function",
+			"ctxName": "$",
+			"captures": false,
+			"canonicalFilename": "index.qwik.mjs_Link_component_handlePreload_74kvkuGdvug",
+			"parent": "s_1raneLGffO8",
+			"origin": "../node_modules/@builder.io/qwik-city/lib/index.qwik.mjs",
+			"loc": [
+				42495,
+				42589
+			]
+		},
+		"s_PmWjL2RrvZM": {
+			"displayName": "index.qwik.mjs_QwikCityMockProvider_component_goto",
+			"hash": "PmWjL2RrvZM",
+			"ctxKind": "function",
+			"ctxName": "$",
+			"captures": false,
+			"canonicalFilename": "index.qwik.mjs_QwikCityMockProvider_component_goto_PmWjL2RrvZM",
+			"parent": "s_MiPVFWJLcMo",
+			"origin": "../node_modules/@builder.io/qwik-city/lib/index.qwik.mjs",
+			"loc": [
+				39542,
+				39620
+			]
+		},
+		"s_US0pTyQnOdc": {
+			"displayName": "index.qwik.mjs_ErrorBoundary_component_useOnWindow",
+			"hash": "US0pTyQnOdc",
+			"ctxKind": "function",
+			"ctxName": "$",
+			"captures": true,
+			"canonicalFilename": "index.qwik.mjs_ErrorBoundary_component_useOnWindow_US0pTyQnOdc",
+			"parent": "s_bmV0oH7tsks",
+			"origin": "../node_modules/@builder.io/qwik-city/lib/index.qwik.mjs",
+			"loc": [
+				59002,
+				59048
+			]
+		},
+		"s_aww2BzpANGM": {
+			"displayName": "index.qwik.mjs_QwikCityProvider_component_goto",
+			"hash": "aww2BzpANGM",
+			"ctxKind": "function",
+			"ctxName": "$",
+			"captures": true,
+			"canonicalFilename": "index.qwik.mjs_QwikCityProvider_component_goto_aww2BzpANGM",
+			"parent": "s_p1yCGpFL1xE",
+			"origin": "../node_modules/@builder.io/qwik-city/lib/index.qwik.mjs",
+			"loc": [
+				26379,
+				28842
+			]
+		},
+		"s_qGVD1Sz413o": {
+			"displayName": "index.qwik.mjs_QwikCityProvider_component_registerPreventNav",
+			"hash": "qGVD1Sz413o",
+			"ctxKind": "function",
+			"ctxName": "$",
+			"captures": false,
+			"canonicalFilename": "index.qwik.mjs_QwikCityProvider_component_registerPreventNav_qGVD1Sz413o",
+			"parent": "s_p1yCGpFL1xE",
+			"origin": "../node_modules/@builder.io/qwik-city/lib/index.qwik.mjs",
+			"loc": [
+				25482,
+				26359
+			]
+		},
+		"s_xe8duyQ5aaU": {
+			"displayName": "index.qwik.mjs_GetForm_component_form_onSubmit_1",
+			"hash": "xe8duyQ5aaU",
+			"ctxKind": "function",
+			"ctxName": "$",
+			"captures": false,
+			"canonicalFilename": "index.qwik.mjs_GetForm_component_form_onSubmit_1_xe8duyQ5aaU",
+			"parent": "s_pWsmcogutG8",
+			"origin": "../node_modules/@builder.io/qwik-city/lib/index.qwik.mjs",
+			"loc": [
+				61318,
+				61654
+			]
+		},
+		"s_zPJUEsxZLIA": {
+			"displayName": "index.qwik.mjs_Link_component_handlePrefetch",
+			"hash": "zPJUEsxZLIA",
+			"ctxKind": "function",
+			"ctxName": "$",
+			"captures": false,
+			"canonicalFilename": "index.qwik.mjs_Link_component_handlePrefetch_zPJUEsxZLIA",
+			"parent": "s_1raneLGffO8",
+			"origin": "../node_modules/@builder.io/qwik-city/lib/index.qwik.mjs",
+			"loc": [
+				41409,
+				41766
+			]
+		},
+		"s_zpHcJzYZ88E": {
+			"displayName": "index.qwik.mjs_GetForm_component_form_onSubmit",
+			"hash": "zpHcJzYZ88E",
+			"ctxKind": "function",
+			"ctxName": "$",
+			"captures": true,
+			"canonicalFilename": "index.qwik.mjs_GetForm_component_form_onSubmit_zpHcJzYZ88E",
+			"parent": "s_pWsmcogutG8",
+			"origin": "../node_modules/@builder.io/qwik-city/lib/index.qwik.mjs",
+			"loc": [
+				60927,
+				61307
+			]
+		}
+	},
+	"qwikLoader": "q-naDMFAHy.js",
+	"platform": {
+		"vite": "",
+		"rollup": "4.60.2",
+		"env": "node",
+		"os": "win32",
+		"node": "22.20.0"
+	}
+}
